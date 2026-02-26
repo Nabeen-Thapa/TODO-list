@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_shared_wellcome_infos",
+  "info": {
+    "displayName": "wellcome-info",
+    "icon": "discuss"
+  },
+  "options": {},
+  "attributes": {
+    "message": {
+      "type": "string"
+    },
+    "showDateTime": {
+      "type": "boolean",
+      "default": true
+    },
+    "timer": {
+      "type": "component",
+      "component": "shared.show-time",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

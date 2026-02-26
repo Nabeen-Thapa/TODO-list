@@ -6,6 +6,12 @@ const config: Core.Config.Middlewares = [
   'strapi::security',
   'strapi::cors',
   'strapi::poweredBy',
+  {
+    name: 'global::send-email',
+  },
+   {
+    name: 'global::check-auth',
+  },
   'strapi::query',
   'strapi::body',
   'strapi::session',

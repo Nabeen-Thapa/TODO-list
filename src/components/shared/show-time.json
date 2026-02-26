@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_shared_show_times",
+  "info": {
+    "displayName": "showTime",
+    "icon": "calendar"
+  },
+  "options": {},
+  "attributes": {
+    "time": {
+      "type": "time"
+    }
+  },
+  "config": {}
+}
